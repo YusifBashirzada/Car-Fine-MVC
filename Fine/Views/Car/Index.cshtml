@@ -1,0 +1,34 @@
+﻿@using Fine.Models
+@model List<Car>
+
+<div class="container">
+    <table class="table">
+        <thead class="thead-dark">
+            <tr>
+                <th scope="col">ID</th>
+                <th scope="col">Model</th>
+                <th scope="col">Year</th>
+                <th scope="col">Owner Name</th>
+                <th scope="col">Passengers</th>
+                <th scope="col">Passport No</th>
+                <th scope="col">Fuel Type</th>
+                <th scope="col">Rating</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var car in Model)
+            {
+                <tr>
+                    <th scope="row">@car.Id</th>
+                    <td>@car.Model</td>
+                    <td>@car.Year</td>
+                    <td>@car.OwnerName</td>
+                    <td>@car.PassengerCount</td>
+                    <td>@car.Passport</td>
+                    <td>@car.Fuel</td>
+                    <td>@car.Point</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+</div>
